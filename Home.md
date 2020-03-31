@@ -4,3 +4,4 @@ Stack Overwhelm is a clone of Stack Overflow. On Stack Overwhelm, users are able
 
 * [MVP List](https://github.com/adammoftah/Stack-Overflow-Clone/wiki/mvp-list)
 * [Schema](https://github.com/adammoftah/Stack-Overflow-Clone/wiki/schema)
+* [Sample State](https://github.com/adammoftah/Stack-Overwhelm/wiki/sample-state)
