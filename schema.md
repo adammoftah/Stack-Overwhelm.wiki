@@ -34,8 +34,6 @@
 | body    | string      |   not null|
 | author_id    | integer      |   not null, indexed, foreign key|
 | question_id    | integer      |   not null, indexed, foreign key|
-| num_upvotes    | integer      |   not null|
-| num_downvotes    | integer      |   not null|
 | created_at    | datetime      |   not null|
 | updated_at    | datetime      |   not null|
 
@@ -43,7 +41,23 @@
 * `author_id` references `users`
 * index on `question_id`
 * `question_id` references `questions`
-* `num_upvotes` and `num_downvotes` initialized at 0
+
+## <mark>`votes`</mark>
+| column name | data type | details|
+| ---- | ---- | ---- |
+| id     | integer | not null, primary key|
+| voter_id    | integer      |   not null, indexed, foreign key|
+| question_id    | integer      |   not null, indexed, foreign key|
+|vote_value| string | not null, indexed |
+
+* index on `author_id`
+* `author_id` references `users`
+* index on `question_id`
+* `question_id` references `questions`
+* `vote_value` will be limited to inclusion within the array: ["up", "down"], indicating whether a user is upvoting or downvoting
+
+
+
 
 ## <mark>`favorites`</mark>
 | column name | data type           | details  |
