@@ -50,8 +50,8 @@
 | question_id    | integer      |   not null, indexed, foreign key|
 |vote_value| string | not null, indexed |
 
-* index on `author_id`
-* `author_id` references `users`
+* index on `voter_id`
+* `voter_id` references `users`
 * index on `question_id`
 * `question_id` references `questions`
 * `vote_value` will be limited to inclusion within the array: ["up", "down"], indicating whether a user is upvoting or downvoting
