@@ -1,35 +1,30 @@
 # Frontend Routes
 ### Component Structure 
-* Root
-     * App
-         * NavigationBar
-         * StackOverwhelm
-              * Users
-              * Questions
-              * Answers
-                   * Votes
-         * NavigationBar
-         * Footer
+* `Root`
+     * `App`
+         * `NavigationBar`
+             * `Search`
+         * `StackOverwhelm`
+              * `Users`
+              * `Questions`
+              * `Answers`
+                   * `Votes`
+         * `Footer`
 
 ### Routes of components to be rendered on the page in between the NavigationBar and the Footer:
+ 
+* `/`
+    + `SplashScreen`
 
-* `/` (if logged in)
+* `/feed`
     + `QuestionIndex`
         + `QuestionIndexItem`  
- 
-* `/` (if logged out)
-    + `SplashScreen`
 
 * `/login`
     + `SessionForm`
 
 * `/signup`
      + `SessionForm`
-
-* `/users/:userId`
-    + `ProfileComponent`
-    + `QuestionIndex`
-        + `QuestionIndexItem`  
 
 * `/questions/new`
     + `QuestionForm`
@@ -39,3 +34,6 @@
 
 * `/questions/:questionId/edit`
     + `QuestionForm`
+
+* `/search`
+    + `Search`
