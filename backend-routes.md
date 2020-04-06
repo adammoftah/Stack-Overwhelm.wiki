@@ -34,3 +34,6 @@
 ### <mark>`votes`</mark>
 * `POST /api/answers/:answer_id/votes` - submit either an upvote or downvote
 * `DELETE /api/answers/:answer_id/votes` - remove either an upvote or downvote
+
+### <mark>`search`</mark>
+• `GET /api/search` - returns questions that relate to a search query
