@@ -48,7 +48,7 @@
 | id     | integer | not null, primary key|
 | voter_id    | integer      |   not null, indexed, foreign key|
 | question_id    | integer      |   not null, indexed, foreign key|
-|vote_value| string | not null, indexed |
+|vote_value| integer | not null, indexed |
 
 * index on `voter_id`
 * `voter_id` references `users`
