@@ -28,18 +28,21 @@
                     body: "React allows us to hold a single source of truth in our state management protocols.",
                     authorId: 12,
                     questionId: 1,
+                    vote_total: 3,
                 },
                 24: {
                     id: 24,
                     body: "At the end of blocks in Javascript. At the end of the last previous part of your life.",
                     authorId: 6,
                     questionId: 2,
+                    vote_total: -2,
                 },
                 33: {
                     id: 33,
                     body: "Super. Super. Super. Less than sign; bluetooth.",
                     authorId: 12,
                     questionId: 3,
+                    vote_total: 0,
                 },
             },
             favorites: {
@@ -55,29 +58,6 @@
                     userId: 6,
                     questionId: 7,
                 },
-            },
-            votes: {
-                4: {
-                    voterId: 6,
-                    answerId: 24,
-                    voteValue: "up",
-                },
-                5: {
-                    voterId: 12,
-                    answerId: 24,
-                    voteValue: "up",
-                },
-                7: {
-                    voterId: 12,
-                    answerId: 24,
-                    voteValue: "down",
-                },
-                8: {
-                    voterId: 12,
-                    answerId: 33,
-                    voteValue: "down",
-                },
-
             },
             users: {
                 6: {
