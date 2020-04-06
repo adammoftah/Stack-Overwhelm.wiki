@@ -54,7 +54,7 @@
 * `voter_id` references `users`
 * index on `question_id`
 * `question_id` references `questions`
-* `vote_value` will be limited to inclusion within the array: ["up", "down"], indicating whether a user is upvoting or downvoting
+* `vote_value` will be limited to inclusion within the array: [-1, 1}, indicating whether a user is upvoting or downvoting, respectively
 
 
 
