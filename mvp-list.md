@@ -1,7 +1,7 @@
 # MVP List
 Stack Overwhelm is a clone of Stack Overflow. On Stack Overwhelm, users are able to publicly ask questions about programming and provide answers to those questions. Users are also able to upvote or downvote answers to questions.
 
-1. ### Hosting on Heroku (4/6/20)
+1. ### Hosting on Heroku (4/6/20, one day)
 
 2. ### User account creation/login plus demo user feature (4/7/20, two days)
 * Users will be able to create accounts with an email address, login, and sign out of those accounts.
