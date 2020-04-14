@@ -54,13 +54,6 @@
 
 * `votes` represents a polymorphic association, whereby question and answers can both be upvoted
 
-    t.integer "voter_id", null: false
-    t.string "votable_type"
-    t.bigint "votable_id"
-    t.string "vote_type", null: false
-
-
-
 ## <mark>`favorites`</mark>
 | column name | data type           | details  |
 | ------------- |---------------| ----- |
