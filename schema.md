@@ -47,16 +47,17 @@
 | column name | data type | details|
 | ---- | ---- | ---- |
 | id     | integer | not null, primary key|
-| voter_id    | integer      |   not null, indexed, foreign key|
-| question_id    | integer      |   not null, indexed, foreign key|
-|vote_value| integer | not null, indexed |
+| voter_id     | integer | not null|
+| votable_type   | string      |   not null, indexed|
+| votable_id   | integer      |   not null, indexed|
+|vote_type| integer | not null |
 
-* index on `voter_id`
-* `voter_id` references `users`
-* index on `question_id`
-* `question_id` references `questions`
-* `vote_value` will be limited to inclusion within the array: [-1, 1}, indicating whether a user is upvoting or downvoting, respectively
+* `votes` represents a polymorphic association, whereby question and answers can both be upvoted
 
+    t.integer "voter_id", null: false
+    t.string "votable_type"
+    t.bigint "votable_id"
+    t.string "vote_type", null: false
 
 
 
